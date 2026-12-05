@@ -1,6 +1,6 @@
 {
-  "version": "v580.0.0.51.74 (patches 1.6.4.mpp)",
-  "versionCode": 70,
-  "zipUrl": "https://github.com/xChickens/revanced-magisk-module/releases/download/70/facebook-devanced-module-v580.0.0.51.74-arm64-v8a.zip",
+  "version": "v580.0.0.51.74 (patches 1.6.6.mpp)",
+  "versionCode": 71,
+  "zipUrl": "https://github.com/xChickens/revanced-magisk-module/releases/download/71/facebook-devanced-module-v580.0.0.51.74-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/xChickens/revanced-magisk-module/update/build.md"
 }
